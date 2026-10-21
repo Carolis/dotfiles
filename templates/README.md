@@ -90,7 +90,9 @@ nix develop ~/dotfiles/templates/rails --command ruby -e "puts RUBY_VERSION"
 | `rails`       | Ruby 3.4, Node 22, PostgreSQL 17, bundler |
 | `rails-7.1`   | Same as `rails` + sqlite, and `.envrc` auto-installs Rails 7.1 into `.gems` |
 | `rails-7.1-react` | `rails-7.1` + yarn, and a `rails-react-init` command that sets up React + TypeScript via esbuild |
+| `ruby-interview` | Ruby 3.4 (minitest, irb bundled) and `entr` — plain Ruby, no database, for live-coding sessions |
 | `ruby-3.3.6`  | Ruby 3.3.6 (pinned), Node 22, PostgreSQL 16, corepack |
+| `ruby-3.4.11` | Ruby 3.4.11 (pinned), Node 24, PostgreSQL 16, corepack — matches purposemed/core |
 | `macos-xcode` | Node 22, GraphicsMagick, ImageMagick, xcbeautify peripheral tooling for native macOS/Xcode apps (the app itself builds via Xcode, not Nix) |
 | `node-pnpm`   | Node 22, pnpm for generic JS/TS projects with no other runtime deps |
 
