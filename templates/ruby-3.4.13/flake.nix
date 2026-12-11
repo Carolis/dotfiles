@@ -1,18 +1,18 @@
 {
-  description = "Ruby 3.4.11 (pinned) dev environment";
+  description = "Ruby 3.4.13 (pinned) dev environment";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
-    # Pinned to the exact nixpkgs commit that ships Ruby 3.4.11
-    nixpkgs-ruby3411.url = "github:NixOS/nixpkgs/5adc50831c259f87faeb09ddf930d43597197473";
+    # Pinned to the exact nixpkgs commit that ships Ruby 3.4.13
+    nixpkgs-ruby3413.url = "github:NixOS/nixpkgs/aa994752b26810444f71141fd14eb427c0748824";
   };
 
-  outputs = { nixpkgs, nixpkgs-ruby3411, ... }:
+  outputs = { nixpkgs, nixpkgs-ruby3413, ... }:
     let
       forAllSystems = fn: nixpkgs.lib.genAttrs [ "aarch64-darwin" "x86_64-linux" ] (system:
         fn {
           pkgs = nixpkgs.legacyPackages.${system};
-          rubyPkgs = nixpkgs-ruby3411.legacyPackages.${system};
+          rubyPkgs = nixpkgs-ruby3413.legacyPackages.${system};
         }
       );
     in
